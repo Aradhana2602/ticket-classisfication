@@ -1,0 +1,23 @@
+ticket_text,category
+My payment was deducted twice,Billing
+Unable to login to my account,Account Access
+App crashes when I open it,Technical Issue
+Refund not received yet,Billing
+How can I reset my password?,Account Access
+Facing error while updating profile,Technical Issue
+Charged but subscription not activated,Billing
+Cannot access my dashboard,Account Access
+ticket_text,category
+My payment was deducted twice,Billing
+Refund not received yet,Billing
+Charged but subscription not activated,Billing
+Incorrect invoice amount,Billing
+Unable to login to my account,Account Access
+How can I reset my password?,Account Access
+Account locked after multiple attempts,Account Access
+Cannot access my dashboard,Account Access
+App crashes when I open it,Technical Issue
+Facing error while updating profile,Technical Issue
+Website is not loading properly,Technical Issue
+Error 500 while submitting form,Technical Issue
+
